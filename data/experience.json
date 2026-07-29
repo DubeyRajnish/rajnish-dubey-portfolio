@@ -1,0 +1,48 @@
+[
+  {
+    "role": "Business Intelligence Manager",
+    "company": "Ascenso Telecom Solutions",
+    "period": "Feb 2023 - Present",
+    "location": "Gurugram, India",
+    "bullets": [
+      "Develop enterprise BI strategy and roadmap for data-driven decisions.",
+      "Build interactive Power BI dashboards and executive reporting with MySQL-backed data.",
+      "Automate multi-source data processing using Python, JSON, XML, and Linux workflows.",
+      "Deliver revenue analytics, KPI alerting, SQL optimization, and scalable ETL solutions on AWS."
+    ],
+    "achievements": [
+      "Reduced reporting time by 40% through automation and dashboard optimization.",
+      "Built reusable data and alerting solutions for multiple telecom markets."
+    ]
+  },
+  {
+    "role": "Business Intelligence Analyst",
+    "company": "RBL Bank",
+    "period": "Jun 2021 - Feb 2023",
+    "location": "India",
+    "bullets": [
+      "Developed Power BI models and SQL dashboards for business stakeholders.",
+      "Managed data sets up to 250TB with attention to quality, governance, and security.",
+      "Optimized SQL queries and ETL pipelines to improve report reliability and performance."
+    ],
+    "achievements": [
+      "Increased operational efficiency by 20% by automating recurring financial reports.",
+      "Improved financial-forecasting accuracy with advanced SQL techniques."
+    ]
+  },
+  {
+    "role": "Data Analyst",
+    "company": "Optimint Solutions",
+    "period": "Mar 2017 - Jun 2021",
+    "location": "India",
+    "bullets": [
+      "Performed customer and operational analysis using Excel and in-house tools.",
+      "Automated manual reporting workflows, improving accuracy and turnaround time.",
+      "Created management dashboards and data-driven recommendations for retention and sales conversion."
+    ],
+    "achievements": [
+      "Reduced data-processing time by 30% through workflow automation.",
+      "Improved business insights with advanced Excel functions and VBA."
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Telecom Revenue Dashboard",
+    "description": "A Power BI command centre for revenue trends, market performance, and operational KPIs.",
+    "stack": ["Power BI", "SQL", "DAX"],
+    "accent": "cyan"
+  },
+  {
+    "title": "Revenue Reconciliation Engine",
+    "description": "Python automation that reconciles revenue data across multi-source telecom systems.",
+    "stack": ["Python", "Pandas", "MySQL"],
+    "accent": "blue"
+  },
+  {
+    "title": "Python Log Processing Framework",
+    "description": "A scalable pipeline for cleaning and analyzing JSON, XML, and server log data.",
+    "stack": ["Python", "Linux", "ETL"],
+    "accent": "violet"
+  },
+  {
+    "title": "KPI Alert Engine",
+    "description": "Threshold-based KPI monitoring with rule-driven email and SMS notifications.",
+    "stack": ["Python", "AWS", "Automation"],
+    "accent": "sky"
+  },
+  {
+    "title": "AWS Analytics Platform",
+    "description": "Cloud-ready data foundation supporting reliable reporting and business intelligence workloads.",
+    "stack": ["AWS", "SQL", "Data Engineering"],
+    "accent": "indigo"
+  },
+  {
+    "title": "Customer Lifecycle Analytics",
+    "description": "Decision-ready customer behavior analysis for retention, conversion, and campaign optimization.",
+    "stack": ["Power BI", "SQL", "Excel"],
+    "accent": "cyan"
+  }
+]

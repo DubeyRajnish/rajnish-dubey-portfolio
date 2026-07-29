@@ -1,0 +1,18 @@
+[
+  {
+    "category": "Business Intelligence",
+    "skills": ["Power BI", "Power Query", "DAX", "Excel", "Executive Reporting"]
+  },
+  {
+    "category": "Programming & Analytics",
+    "skills": ["Python", "Pandas", "NumPy", "SQL", "MySQL", "JSON", "XML", "REST APIs"]
+  },
+  {
+    "category": "Data Engineering",
+    "skills": ["ETL", "Data Modeling", "Linux", "Automation", "Log Processing", "Data Quality"]
+  },
+  {
+    "category": "Cloud & Delivery",
+    "skills": ["AWS", "Git", "Streamlit", "Dash", "Plotly", "Machine Learning"]
+  }
+]

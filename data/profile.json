@@ -1,0 +1,27 @@
+{
+  "name": "Rajnish Dubey",
+  "initials": "RD",
+  "role": "Business Intelligence Manager",
+  "experience": "10+",
+  "email": "ca.rajnishdubey@gmail.com",
+  "phone": "+91 80769 57752",
+  "location": "Gurugram, Haryana, India",
+  "linkedin": "https://www.linkedin.com/in/rajnish-dubey-6249a3164/",
+  "summary": "Results-driven Business Intelligence Manager with 10+ years of experience translating complex data into executive decisions. I build scalable analytics systems across Power BI, Python, SQL, AWS, Linux, and data engineering - with a focus on revenue intelligence, telecom analytics, and automation.",
+  "specialties": [
+    "Business Intelligence",
+    "Python Developer",
+    "Power BI Expert",
+    "SQL Specialist",
+    "Telecom Analytics",
+    "Revenue Intelligence",
+    "AWS",
+    "Data Engineering"
+  ],
+  "stats": [
+    { "value": 10, "suffix": "+", "label": "Years Experience" },
+    { "value": 20, "suffix": "+", "label": "International Projects" },
+    { "value": 10, "suffix": "+", "label": "Countries Supported" },
+    { "value": 40, "suffix": "%", "label": "Reporting Automation" }
+  ]
+}
